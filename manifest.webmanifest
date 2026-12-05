@@ -1,0 +1,17 @@
+{
+  "name": "Seat & Greet – Who sits where?",
+  "short_name": "Seat & Greet",
+  "description": "Setz die Tiere so hin, dass alle glücklich sind.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6eee3",
+  "theme_color": "#b3263a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
